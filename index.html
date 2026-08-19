@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Plano de Mídia Meta Ads · Romero Benfica Advocacia · Raio-X Ambiental da Propriedade Rural</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300&family=Outfit:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a0908;--bg2:#13110f;--card:#1a1714;--ink:#f5f1ea;--soft:#a8a096;--dim:#6b6459;--rule:rgba(245,241,234,.08);--orange:#ff8a3d;--green:#86c94a;--orange-soft:rgba(255,138,61,.12);--green-soft:rgba(134,201,74,.12);--serif:'Fraunces',Georgia,serif;--sans:'Outfit',system-ui,sans-serif;--mono:'JetBrains Mono',monospace}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-weight:300;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:940px;margin:0 auto;padding:0 32px}
+section{padding:64px 0;border-top:1px solid var(--rule)}
+section.alt{background:var(--bg2)}
+.eyebrow{font-family:var(--mono);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--orange);margin-bottom:16px}
+h1{font-family:var(--serif);font-weight:300;font-size:clamp(36px,5.6vw,66px);line-height:1.05;letter-spacing:-.03em;margin-bottom:24px}
+h1 em,h2 em{font-style:italic;color:var(--orange)}
+h2{font-family:var(--serif);font-weight:300;font-size:clamp(28px,4vw,44px);line-height:1.1;letter-spacing:-.02em;margin-bottom:20px}
+h3{font-family:var(--serif);font-weight:400;font-size:clamp(21px,2.6vw,27px);line-height:1.2;margin:26px 0 10px}
+h4{font-weight:500;font-size:15px;margin-bottom:8px}
+p{margin-bottom:14px;color:var(--soft)}
+p strong{color:var(--ink);font-weight:500}
+p.lead{font-size:19px;line-height:1.5;color:var(--ink)}
+.meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:16px 26px;margin-top:30px;padding-top:24px;border-top:1px solid var(--rule)}
+.meta span{display:block;font-family:var(--mono);font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--dim);margin-bottom:6px}
+.meta b{font-weight:400;font-size:15px}
+.hero{padding:84px 0 56px;border-top:none;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;top:-160px;right:-120px;width:500px;height:500px;border-radius:50%;background:radial-gradient(closest-side,var(--orange-soft),transparent 70%);filter:blur(40px);pointer-events:none}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:var(--card);border:1px solid var(--rule);border-radius:3px;padding:22px 24px}
+.card p{font-size:15px;margin-bottom:8px}
+.card p:last-child{margin-bottom:0}
+.tag{display:inline-block;font-family:var(--mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;padding:4px 8px;border:1px solid var(--rule);border-radius:2px;color:var(--soft);margin-bottom:12px}
+.tag.o{color:var(--orange);border-color:rgba(255,138,61,.35);background:var(--orange-soft)}
+.tag.g{color:var(--green);border-color:rgba(134,201,74,.35);background:var(--green-soft)}
+table{width:100%;border-collapse:collapse;margin:16px 0 6px;font-size:15px}
+th,td{text-align:left;padding:11px 10px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-family:var(--mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--dim);font-weight:500}
+td{color:var(--soft)}td b{color:var(--ink);font-weight:500}
+td.mono{font-family:var(--mono);font-size:13px}td.o{color:var(--orange);font-family:var(--mono);font-size:13px}td.g{color:var(--green);font-family:var(--mono);font-size:13px}
+.note{background:var(--orange-soft);border:1px solid rgba(255,138,61,.25);border-radius:3px;padding:16px 20px;margin:20px 0;font-size:15px;color:var(--ink)}
+.note b{color:var(--orange);font-weight:500}
+.note.g{background:var(--green-soft);border-color:rgba(134,201,74,.25)}.note.g b{color:var(--green)}
+.timeline{display:grid;grid-template-columns:repeat(4,1fr);margin:26px 0 6px;position:relative}
+.timeline::before{content:"";position:absolute;left:0;right:0;top:9px;height:1px;background:var(--rule)}
+.tl{padding-right:14px;position:relative}
+.tl::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--dim);display:block;margin-bottom:14px;position:relative;z-index:1;border:2px solid var(--bg2)}
+.tl.now::before{background:var(--orange);box-shadow:0 0 0 6px var(--orange-soft)}.tl.next::before{background:var(--green)}
+.tl .d{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--orange);margin-bottom:5px}.tl.next .d{color:var(--green)}
+.tl .t{font-size:14px;color:var(--soft);line-height:1.45}.tl .t b{color:var(--ink);font-weight:500;display:block;margin-bottom:2px}
+ul.clean{list-style:none;margin:8px 0 16px}
+ul.clean li{padding:8px 0 8px 20px;position:relative;color:var(--soft);font-size:15px;border-bottom:1px solid var(--rule)}
+ul.clean li::before{content:"—";position:absolute;left:0;color:var(--orange);font-family:var(--mono)}
+ul.clean li b{color:var(--ink);font-weight:500}
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin:18px 0}
+.step{background:var(--card);border:1px solid var(--rule);border-radius:3px;padding:16px}
+.step .n{font-family:var(--mono);font-size:10px;letter-spacing:.16em;color:var(--orange);margin-bottom:8px}
+.step.rx{border-color:rgba(134,201,74,.4);background:var(--green-soft)}.step.rx .n{color:var(--green)}
+.step b{display:block;font-weight:500;font-size:14px;margin-bottom:5px}
+.step p{font-size:13px;margin:0}
+.q{border:1px solid rgba(255,138,61,.35);background:var(--card);border-radius:3px;padding:20px 24px;margin-bottom:14px}
+.q h4{color:var(--orange);font-family:var(--serif);font-weight:400;font-size:20px;margin-bottom:8px}
+.q p{font-size:15px;margin-bottom:6px}
+.signature{margin-top:36px;padding-top:20px;border-top:1px solid var(--rule);font-size:14px;color:var(--dim);line-height:1.7}
+.signature b{color:var(--ink);font-weight:500}
+@media (max-width:820px){.wrap{padding:0 22px}section{padding:48px 0}.hero{padding:60px 0 40px}.grid2,.grid3,.steps{grid-template-columns:1fr}.timeline{grid-template-columns:1fr;gap:16px}.timeline::before{display:none}.tl{display:grid;grid-template-columns:18px 1fr;gap:12px}.tl::before{margin:6px 0 0}th,td{padding:9px 7px;font-size:14px}}
+</style>
+</head>
+<body>
+
+<section class="hero"><div class="wrap">
+  <div class="eyebrow">Plano de mídia Meta Ads · Romero Benfica Advocacia Ambiental e Minerária</div>
+  <h1>O produtor autuado procura advogado em poucos dias. Este plano coloca o Raio-X na frente dele <em>nesse momento</em>.</h1>
+  <p class="lead">Campanha de formulários no Meta Ads para produtor rural autuado, embargado ou prestes a contratar crédito. O Raio-X Ambiental entra como primeiro passo com preço e prazo fechados; o contrato de defesa, desembargo ou regularização vem em cima do relatório.</p>
+  <div class="meta">
+    <div><span>Plataforma</span><b>Meta Ads (Facebook + Instagram)</b></div>
+    <div><span>Verba</span><b>R$ 3.000 (mês 1) → R$ 5.000/mês</b></div>
+    <div><span>Oferta</span><b>Raio-X Ambiental da Propriedade Rural</b></div>
+    <div><span>Ciclo</span><b>90 dias · início set/2026</b></div>
+  </div>
+</div></section>
+
+<!-- 1 · ESTUDO EM NÚMEROS -->
+<section class="alt"><div class="wrap">
+  <div class="eyebrow">O estudo em números</div>
+  <h2>Onde está a demanda e o que ela vale.</h2>
+  <div class="grid3">
+    <div class="card"><span class="tag o">Fiscalização</span><p><strong>54,9%</strong> da área suprimida e fiscalizada no país está no Cerrado (MATOPIBA + MT); <strong>29,4%</strong> na Amazônia Legal.</p></div>
+    <div class="card"><span class="tag o">Ticket</span><p><strong>R$ 15 mil a R$ 150 mil</strong> por contrato de defesa, desembargo ou regularização. Projeção conservadora: R$ 25–35 mil.</p></div>
+    <div class="card"><span class="tag o">Gatilho</span><p><strong>Até 72 horas</strong> entre a autuação por satélite e a trava no banco, frigorífico ou trading. É a janela em que o produtor procura advogado.</p></div>
+    <div class="card"><span class="tag">Crédito · Res. CMN 5.193</span><p>Sem CAR ativo ou com embargo por desmatamento ilegal: <strong>sem crédito rural</strong>.</p></div>
+    <div class="card"><span class="tag">Crédito · Res. CMN 5.268 / 5.303</span><p>Banco consulta satélite antes de liberar crédito. Obrigatório para imóveis acima de 15 módulos em <strong>4/jan/2027</strong>; 4–15 módulos em jul/2027.</p></div>
+    <div class="card"><span class="tag">Canal · ABMRA</span><p><strong>98%</strong> das propriedades com internet; <strong>96%</strong> usam WhatsApp para decisão de negócio.</p></div>
+  </div>
+  <table style="margin-top:22px">
+    <thead><tr><th>Região</th><th>Polos-alvo</th><th>Perfil</th></tr></thead>
+    <tbody>
+      <tr><td><b>Cerrado · MATOPIBA + MT</b></td><td>Sorriso, Lucas do Rio Verde, Sinop, Campo Novo do Parecis (MT) · Luís Eduardo Magalhães, Barreiras (BA) · Balsas (MA) · Uruçuí (PI) · Gurupi, Porto Nacional (TO)</td><td>Grãos e expansão de área. Maior volume de autos e travas bancárias.</td></tr>
+      <tr><td><b>Amazônia Legal</b></td><td>São Félix do Xingu, Redenção, Paragominas, Novo Progresso (PA) · Alta Floresta, Juara (MT) · Porto Velho, Ji-Paraná (RO) · Humaitá (AM)</td><td>Pecuária extensiva. Embargos remotos.</td></tr>
+      <tr><td><b>Centro-Sul</b></td><td>Rio Verde, Jataí, Cristalina (GO) · Dourados, Maracaju (MS) · Cascavel, Toledo (PR) · Goiânia, Anápolis, Brasília (cidade-sede do proprietário)</td><td>Alto ticket, renovação de crédito. Base do escritório.</td></tr>
+    </tbody>
+  </table>
+</div></section>
+
+<!-- 3 · ETAPAS -->
+<section><div class="wrap">
+  <div class="eyebrow">Três etapas</div>
+  <h2>Criativo, região, escala.</h2>
+  <table>
+    <thead><tr><th class="mono">Etapa</th><th>O que testamos</th><th>Critério para avançar</th></tr></thead>
+    <tbody>
+      <tr><td class="mono">1 · Criativos</td><td>Volume de criativos, território fixo. Leitura por custo por lead qualificado e resposta no WhatsApp.</td><td>Pelo menos <b>3 criativos bons</b> (custo por lead qualificado abaixo da média e lead que responde).</td></tr>
+      <tr><td class="mono">2 · Regiões</td><td>Com os criativos validados, os polos entram um a um: Cerrado, Amazônia Legal, Centro-Sul.</td><td>Região com custo por lead qualificado e taxa de reunião dentro da meta.</td></tr>
+      <tr><td class="mono">3 · Escala</td><td>Verba concentrada no criativo e na região validados. Novos criativos e novas regiões só entram como teste paralelo, com verba pequena.</td><td>Raio-X contratados e contratos principais por mês, conforme projeção.</td></tr>
+    </tbody>
+  </table>
+  <h4 style="margin-top:24px">Criativos</h4>
+  <p>Faremos uma curadoria de referências antes de gravar. Neste começo o que importa é volume: <strong>no mínimo 8 criativos por semana</strong>, para a etapa 1 ter o que testar. Conforme acertamos a mão, o volume necessário diminui.</p>
+</div></section>
+
+<!-- 5 · DECISÕES -->
+<section class="alt"><div class="wrap">
+  <div class="eyebrow">Alinhamentos</div>
+  <h2>Para decidir juntos.</h2>
+  <div class="q">
+    <h4>Rodar remarketing?</h4>
+  </div>
+  <div class="q">
+    <h4>Leads por e-mail</h4>
+    <p>Na campanha de formulários, cada lead chega por e-mail no momento em que preenche. Está ok para a rotina de vocês? Para qual e-mail enviamos?</p>
+  </div>
+  <div class="signature">
+    <b>Daniel Padilha</b> · Pongui Marketing Jurídico · Método Vórtex Jurídico<br>
+    Plano de mídia Meta Ads · Romero Benfica Advocacia Ambiental e Minerária · Agosto de 2026
+  </div>
+</div></section>
+
+</body>
+</html>
